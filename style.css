@@ -1,0 +1,101 @@
+:root {
+    --primary-color: #2c3e50;
+    --secondary-color: #3498db;
+    --background-color: #f0f3f5;
+    --container-bg-color: #ffffff;
+    --text-color: #333;
+    --correct-bg: #d4edda;
+    --correct-text: #155724;
+    --incorrect-bg: #f8d7da;
+    --incorrect-text: #721c24;
+    --explanation-bg: #fff3cd;
+}
+
+body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 20px;
+    background-color: var(--background-color);
+    color: var(--text-color);
+}
+
+.main-container {
+    max-width: 900px;
+    margin: auto;
+    background: var(--container-bg-color);
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+}
+
+h1 { text-align: center; color: var(--primary-color); margin-bottom: 30px; }
+h2 { font-size: 1.4em; border-bottom: 2px solid var(--secondary-color); padding-bottom: 8px; margin-bottom: 20px; }
+
+.tabs-container {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 25px;
+    border-bottom: 1px solid #ddd;
+    overflow-x: auto;
+}
+
+.tab-button {
+    padding: 10px 15px;
+    border: none;
+    background: none;
+    cursor: pointer;
+    font-weight: 600;
+    color: #666;
+    border-bottom: 3px solid transparent;
+}
+
+.tab-button.active {
+    color: var(--secondary-color);
+    border-bottom-color: var(--secondary-color);
+}
+
+.quiz-tab-content { display: none; }
+.quiz-tab-content.active { display: block; }
+
+.question-block {
+    margin-bottom: 20px;
+    padding: 15px;
+    border: 1px solid #eee;
+    border-radius: 8px;
+}
+
+.options-container label {
+    display: block;
+    background: #f9f9f9;
+    margin: 8px 0;
+    padding: 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    border: 1px solid #ddd;
+}
+
+.options-container label.correct { background: var(--correct-bg); color: var(--correct-text); border-color: #c3e6cb; }
+.options-container label.incorrect { background: var(--incorrect-bg); color: var(--incorrect-text); border-color: #f5c6cb; }
+
+.explanation {
+    margin-top: 10px;
+    padding: 10px;
+    background: var(--explanation-bg);
+    border-radius: 5px;
+    font-size: 0.9em;
+    display: none;
+}
+
+.explanation.visible { display: block; }
+
+.reset-button {
+    width: 100%;
+    padding: 12px;
+    background: #6c757d;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}

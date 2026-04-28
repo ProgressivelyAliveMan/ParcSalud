@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Guía de Salud Profesional</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="main-container">
+        <h1>Salud para el Ejercicio Profesional - Parcial</h1>
+        <div class="tabs-container">
+            <button class="tab-button active" data-tab="modulo1">Módulo 1</button>
+            <button class="tab-button" data-tab="vaca">La Vaca</button>
+            <button class="tab-button" data-tab="snowpiercer">Snowpiercer</button>
+            <button class="tab-button" data-tab="theroad">The Road</button>
+        </div>
+        <div id="modulo1" class="quiz-tab-content active">
+            <div class="quiz-area" id="quiz-area-modulo1"></div>
+            <button class="reset-button" data-quiz="modulo1">Reiniciar</button>
+        </div>
+        <div id="vaca" class="quiz-tab-content">
+            <div class="quiz-area" id="quiz-area-vaca"></div>
+            <button class="reset-button" data-quiz="vaca">Reiniciar</button>
+        </div>
+        <div id="snowpiercer" class="quiz-tab-content">
+            <div class="quiz-area" id="quiz-area-snowpiercer"></div>
+            <button class="reset-button" data-quiz="snowpiercer">Reiniciar</button>
+        </div>
+        <div id="theroad" class="quiz-tab-content">
+            <div class="quiz-area" id="quiz-area-theroad"></div>
+            <button class="reset-button" data-quiz="theroad">Reiniciar</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
